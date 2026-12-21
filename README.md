@@ -267,4 +267,8 @@ geovision-explorer/
 
 ## Team
 
+- Francesca Di Criscio
+- Chiara Vulpiani
+- Rachele Vulpiani
+
 Indicative split: dataset and annotations · visual recognition · OCR and fusion · video and evaluation.
